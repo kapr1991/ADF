@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "ADF-Project-Demo-2025"
+		},
+		"LS_snowflakeDB_password": {
+			"value": ""
+		},
+		"LS_Blobstorge_sasUri": {
+			"value": ""
+		},
+		"LS_snowflakeDB_properties_typeProperties_database": {
+			"value": "SAMPLE_DB"
+		},
+		"LS_snowflakeDB_properties_typeProperties_host": {
+			"value": "LKDQORU-FX58245.snowflakecomputing.com"
+		}
+	}
+}
