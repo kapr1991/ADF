@@ -1,0 +1,9 @@
+{
+	"name": "ADF-Project-Demo-2025",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "60d83c07-d0a1-4563-9ac5-cd1df880886c",
+		"tenantId": "6cb85418-8f23-431b-a38c-53afabd3bdda"
+	}
+}

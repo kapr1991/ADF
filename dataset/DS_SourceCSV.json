@@ -1,0 +1,70 @@
+{
+	"name": "DS_SourceCSV",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_Blobstorge",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "vgsales.csv",
+				"container": "db1sample"
+			},
+			"columnDelimiter": ",",
+			"rowDelimiter": "\r\n",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "Rank",
+				"type": "String"
+			},
+			{
+				"name": "Name",
+				"type": "String"
+			},
+			{
+				"name": "Platform",
+				"type": "String"
+			},
+			{
+				"name": "Year",
+				"type": "String"
+			},
+			{
+				"name": "Genre",
+				"type": "String"
+			},
+			{
+				"name": "Publisher",
+				"type": "String"
+			},
+			{
+				"name": "NA_Sales",
+				"type": "String"
+			},
+			{
+				"name": "EU_Sales",
+				"type": "String"
+			},
+			{
+				"name": "JP_Sales",
+				"type": "String"
+			},
+			{
+				"name": "Other_Sales",
+				"type": "String"
+			},
+			{
+				"name": "Global_Sales",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

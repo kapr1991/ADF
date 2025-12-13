@@ -1,0 +1,17 @@
+{
+	"name": "DS_snowflakeTables",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_snowflakeDB",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SnowflakeV2Table",
+		"schema": [],
+		"typeProperties": {
+			"schema": "RAW",
+			"table": "VGSALES"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
